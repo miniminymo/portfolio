@@ -49,13 +49,11 @@
   .hero-meta-role { font-size: 13px; font-weight: 500; color: var(--ink); letter-spacing: 0.01em; }
   .hero-meta-dept { font-size: 13px; color: var(--muted); }
 
-  .advisors-block { margin: 16px 0 22px; padding: 14px 16px; border-left: 2px solid var(--accent); background: var(--accent-light); border-radius: 0 3px 3px 0; }
-  .advisors-label { font-size: 10.5px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; font-family: var(--sans-en); }
-.advisors-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .advisor-item { display: flex; flex-direction: column; gap: 2px; }
-  .advisor-name { font-size: 13.5px; font-weight: 500; color: var(--ink); text-decoration: none; }
-  a.advisor-name:hover { color: var(--accent); }
-  .advisor-inst { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  /* ADVISOR — minimal inline presentation (updated) */
+  .advisor-line { margin: 20px 0 26px; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 12px; row-gap: 4px; }
+  .advisor-line-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+  .advisor-line a { font-size: 13.5px; font-weight: 500; color: var(--accent); text-decoration: none; }
+  .advisor-line a:hover { text-decoration: underline; }
 
   .hero-bio { font-size: 15px; line-height: 1.88; color: #3A3832; }
   .hero-bio + .hero-bio { text-indent: 1.4em; margin-top: 12px; }
@@ -156,9 +154,8 @@
   /* RESPONSIVE */
   @media (max-width: 680px) {
     #hero { padding-top: 100px; }
-    .advisors-grid { grid-template-columns: 1fr; gap: 10px; }
     .timeline-item, .pub-item { grid-template-columns: 1fr; gap: 4px; }
-.contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
     .nav-links { display: none; }
 }
 
@@ -186,18 +183,9 @@
 <span class="hero-meta-dept">Graduate School of Health Science and Technology · UNIST</span>
 </div>
 </div>
-<div class="advisors-block">
-<div class="advisors-label"><span>Co-Advised by</span></div>
-<div class="advisors-grid">
-<div class="advisor-item">
-<a class="advisor-name" href="https://kaisthailab.notion.site/" rel="noopener" target="_blank">Dooyoung Jung, M.D., Ph.D. ↗</a>
-<span class="advisor-inst">School of Digital Humanities and Computational Social Sciences<br/>KAIST</span>
-</div>
-<div class="advisor-item">
-<a class="advisor-name" href="https://www.icbmlab.com/%ED%99%88" rel="noopener" target="_blank">Minhyuk Lim, M.D., Ph.D. ↗</a>
-<span class="advisor-inst">Graduate School of Health Science and Technology<br/>UNIST</span>
-</div>
-</div>
+<div class="advisor-line">
+  <span class="advisor-line-label">Advisor</span>
+  <a href="https://www.icbmlab.com/%ED%99%88" target="_blank" rel="noopener">Minhyuk Lim, M.D., Ph.D. ↗</a>
 </div>
 <p class="hero-bio">Drawing on my background in nursing and training in engineering, I study how mental health experiences such as anxiety, depression, and distress vary across individuals and over time. I am interested in how these experiences are reflected in subjective reports, behavior, physiology, and everyday life, and in the patterns that emerge across these different sources of information.</p>
 <p class="hero-bio">I use digital technologies and longitudinal data to better capture these patterns and understand what they may mean for individual care. By bringing together different forms of information, I hope to contribute to healthcare systems that can respond more meaningfully to individual needs. Ultimately, I hope this work can support more precise and human-centered decision-making in healthcare.</p>
